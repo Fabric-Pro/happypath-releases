@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="166" height="28" role="img" aria-label="View in HappyPath">
+  <rect width="166" height="28" rx="5" fill="#ff9900"/>
+  <path transform="translate(9 5.5) scale(.375)" fill="none" stroke="#171717" stroke-width="7.8" stroke-linecap="round" d="M7 6v28C10 21 15 14 21 14c11 0-1 20 10 20 4 0 7-5 10-13"/>
+  <text x="32" y="19" font-family="Arial, sans-serif" font-size="14" fill="#171717">View in HappyPath</text>
+</svg>
